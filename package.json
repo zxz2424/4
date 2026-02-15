@@ -1,0 +1,33 @@
+{
+  "name": "3d-track-platform",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.5.0",
+    "cesium": "1.97.0",
+    "lodash-es": "^4.17.23",
+    "vue": "^3.4.37",
+    "vue-cesium": "^3.2.12"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.6.2",
+    "vite": "^5.4.0",
+    "vite-plugin-cesium": "^1.2.23",
+    "vite-plugin-static-copy": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0 <19.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "browserslist": [
+  "last 2 versions",
+  "not dead",
+  "IE 11"
+]
+}
